@@ -1,0 +1,16 @@
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\bin\Debug\net8.0-windows\Dz_curency_convertor_CSharp.exe
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\bin\Debug\net8.0-windows\Dz_curency_convertor_CSharp.deps.json
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\bin\Debug\net8.0-windows\Dz_curency_convertor_CSharp.runtimeconfig.json
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\bin\Debug\net8.0-windows\Dz_curency_convertor_CSharp.dll
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\bin\Debug\net8.0-windows\Dz_curency_convertor_CSharp.pdb
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.Form1.resources
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.csproj.GenerateResource.cache
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.AssemblyInfoInputs.cache
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.AssemblyInfo.cs
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.dll
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\refint\Dz_curency_convertor_CSharp.dll
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.pdb
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\Dz_curency_convertor_CSharp.genruntimeconfig.cache
+C:\Users\kutum\source\repos\Dz_curency_convertor_CSharp\Dz_curency_convertor_CSharp\obj\Debug\net8.0-windows\ref\Dz_curency_convertor_CSharp.dll
